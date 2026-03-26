@@ -1,0 +1,15 @@
+<nav>
+  <div class="nav-brand">AgapayMD</div>
+  <div class="nav-links">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Home</a>
+    <a routerLink="/clinics" routerLinkActive="active">Clinics</a>
+    <a routerLink="/symptoms" routerLinkActive="active">Symptom Checker</a>
+    <a routerLink="/appointment" routerLinkActive="active">Appointment</a>
+    <a routerLink="/weather" routerLinkActive="active">Weather Tips</a>
+    <a routerLink="/login" routerLinkActive="active">Admin</a>
+  </div>
+</nav>
+
+<main>
+  <router-outlet />
+</main>
